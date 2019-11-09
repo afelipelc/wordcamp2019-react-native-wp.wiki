@@ -12,11 +12,13 @@ import {
 
 import { MonoText } from '../components/StyledText';
 import Message from './Message';
+import Posts from '../components/Posts';
 
 export default function HomeScreen() {
   return (
     <View style={styles.container}>
-      <Message  name="Felipe Lima" mode="dark" />
+      <Message  name="Felipe Lima" />
+      <Posts />
     </View>
   );
 }
