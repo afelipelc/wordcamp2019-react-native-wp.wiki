@@ -32,17 +32,21 @@ const Posts = ({ mode }) => {
             />;
         });
     };
+    
+    const noPosts = () => {
+        if(!posts.length){
+            return <Text>Ningún Post</Text>
+        }
+        return null;
+    };
+
     return (
         <ScrollView
             style={[styles.container, (mode === 'dark' ? theme.darkMode : theme.ligtMode)]}
             contentContainerStyle={styles.contentContainer}>
             <View>
                 {renderPosts()}
-                {!posts.length && (
-                    <View>
-                        <Text>Ningún post</Text>
-                    </View>
-                )}
+                {noPosts()}
             </View>
         </ScrollView>
     );
